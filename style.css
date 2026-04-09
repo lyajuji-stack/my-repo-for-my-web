@@ -1,0 +1,89 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+font-weight: 400;
+}
+
+.container {
+    display: flex;           /* Выстраивает дочерние элементы в ряд */
+    flex-direction: row;     /* (По умолчанию) Направление в ряд */
+    justify-content: center; /* Распределяет блоки (слева, по центру, справа) */
+    gap: 10px;               /* Задает фиксированное расстояние между блоками */
+    background-color: #f2f6f8;;
+    color: rgb(27, 27, 27);              /* Цвет текста внутри шапки */
+    padding: 20px;
+    margin: 5px;
+    border-radius: 15px;
+  }
+  .item1 {
+    background-color: rgba(224, 130, 6, 0.5); /* Темно-синий цвет */
+    padding-inline: 5px;
+    border-radius: 15px;
+  }
+  .item2 {
+    
+    background-color: rgba(6, 108, 224, 0.5); /* Темно-синий цвет */
+    padding-inline: 5px;
+    border-radius: 15px;
+  }
+  .item3 {
+    
+    background-color: rgba(196, 116, 178, 0.322); /* Темно-синий цвет */
+    padding-inline: 5px;
+    border-radius: 15px;  
+  }
+  .main-nav ul {
+    display: flex;       /* Выстраиваем элементы списка li в ряд */
+    list-style: none;    /* Убираем точки (маркеры) списка */
+    gap: 20px;           /* Расстояние между ссылками */
+    margin: 0;
+    padding: 0;
+     justify-content: center;
+}
+
+.main-nav a {
+    text-decoration: none; /* Убираем подчеркивание у ссылок */
+    color: inherit;        /* Ссылка берет цвет у родителя */
+}
+
+.main-nav-bar {
+    background-color: #e9f7ff;
+    color: rgb(27, 27, 27);              /* Цвет текста внутри шапки */
+    padding-top: 10px;
+    border-radius: 15px;
+   
+}
+   /* 1. Сначала выстраиваем их в ряд (через родителя) */
+.main-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 15px; /* Расстояние МЕЖДУ кнопками */
+    padding: 0;
+}
+
+/* 2. Стилизуем каждый отдельный элемент li (как кнопку) */
+.main-nav li {
+    background-color: #ffffff;    /* Цвет фона каждого пункта */
+    padding: 8px 16px;            /* Внутренние отступы (высота и ширина) */
+    border-radius: 10px;          /* Закругление углов каждой "кнопки" */
+    transition: 0.3s;             /* Плавность при наведении */
+}
+
+/* 3. Эффект при наведении курсора */
+.main-nav li:hover {
+    background-color: #3498db;    /* Меняем фон при наведении */
+    transform: translateY(-2px);  /* Легкий подъем вверх */
+}
+
+/* 4. Стили текста внутри */
+.main-nav a {
+    text-decoration: none;
+    color: #333;
+}
+
+.main-nav li:hover a {
+    color: white;                 /* Цвет текста меняется на белый при наведении на блок */
+}
+
+
+
+
